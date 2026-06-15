@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitor Franco Silva | Portfólio</title>
+    <meta
+      name="description"
+      content="Portfólio de Vitor Franco Silva, estudante de Engenharia de Software no UniCEUB."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <span class="brand-mark">VF</span>
+        <span>Vitor Franco Silva</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#perfil">Perfil</a>
+        <a href="#competencias">Competências</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#atividades">Atividades</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-label="Apresentação">
+        <img
+          class="hero-bg"
+          src="assets/hero-workspace.png"
+          alt="Arte abstrata com as iniciais VF e elementos de tecnologia"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Estudante de Engenharia de Software</p>
+          <h1>Vitor Franco Silva</h1>
+          <p class="hero-text">
+            Em formação no UniCEUB, com base em lógica de programação e aprendizado contínuo em
+            Java, SQL e desenvolvimento de soluções.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#competencias">Ver competências</a>
+            <a class="button secondary" href="#experiencia">Minha experiência</a>
+          </div>
+        </div>
+        <figure class="hero-photo reveal" aria-label="Foto de perfil de Vitor Franco Silva">
+          <img src="assets/profile-vitor.png" alt="Foto de perfil de Vitor Franco Silva" />
+        </figure>
+      </section>
+
+      <section class="section intro" id="perfil">
+        <div class="section-inner two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Perfil</p>
+            <h2>Comunicação, responsabilidade e vontade de evoluir.</h2>
+          </div>
+          <div class="profile-copy reveal">
+            <p>
+              Sou estudante de Engenharia de Software no UniCEUB, com conhecimento em lógica de
+              programação e aprendizado em Java e SQL. Tenho facilidade para trabalhar em equipe,
+              sou comunicativo, atencioso e responsável.
+            </p>
+            <p>
+              Atualmente atuo como gerente e responsável administrativo no Mg Bar e Restaurante
+              Choparia Sudoeste, onde desenvolvo habilidades práticas de gestão, liderança,
+              organização de processos e tomada de decisão.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="competencias">
+        <div class="section-inner">
+          <div class="section-title reveal">
+            <p class="eyebrow">Competências</p>
+            <h2>Conhecimentos em desenvolvimento</h2>
+          </div>
+
+          <div class="skill-controls reveal" role="tablist" aria-label="Filtrar competências">
+            <button class="filter active" type="button" data-filter="all" aria-selected="true">Todas</button>
+            <button class="filter" type="button" data-filter="linguagens" aria-selected="false">Linguagens</button>
+            <button class="filter" type="button" data-filter="fundamentos" aria-selected="false">Fundamentos</button>
+            <button class="filter" type="button" data-filter="pessoais" aria-selected="false">Pessoais</button>
+          </div>
+
+          <div class="skill-grid">
+            <article class="skill-card reveal" data-category="linguagens">
+              <span class="skill-level">Básico</span>
+              <h3>Python</h3>
+              <p>Primeiros fundamentos para resolução de problemas e raciocínio lógico.</p>
+            </article>
+            <article class="skill-card reveal" data-category="linguagens">
+              <span class="skill-level">Em aprendizado</span>
+              <h3>Java</h3>
+              <p>Estudo de sintaxe, estrutura de programas e conceitos de programação.</p>
+            </article>
+            <article class="skill-card reveal" data-category="linguagens">
+              <span class="skill-level">Em aprendizado</span>
+              <h3>SQL</h3>
+              <p>Noções iniciais de consultas e organização de dados em bancos relacionais.</p>
+            </article>
+            <article class="skill-card reveal" data-category="fundamentos">
+              <span class="skill-level">Base técnica</span>
+              <h3>Lógica de programação</h3>
+              <p>Construção de soluções com sequências, decisões, repetições e análise de problemas.</p>
+            </article>
+            <article class="skill-card reveal" data-category="fundamentos">
+              <span class="skill-level">Base técnica</span>
+              <h3>Banco de dados</h3>
+              <p>Aprendizado dos conceitos essenciais para armazenamento e consulta de informações.</p>
+            </article>
+            <article class="skill-card reveal" data-category="pessoais">
+              <span class="skill-level">Comportamental</span>
+              <h3>Trabalho em equipe</h3>
+              <p>Comunicação clara, atenção às pessoas e responsabilidade nas entregas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="experiencia">
+        <div class="section-inner two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experiência</p>
+            <h2>Gestão prática e liderança no dia a dia.</h2>
+          </div>
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <div class="timeline-date">Desde janeiro de 2026</div>
+              <h3>Gerente</h3>
+              <p class="place">Mg Bar e Restaurante Choparia Sudoeste</p>
+              <p>
+                Responsável pela gestão administrativa do estabelecimento, organização de processos,
+                liderança de equipe e tomada de decisões estratégicas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education" id="formacao">
+        <div class="section-inner">
+          <div class="section-title reveal">
+            <p class="eyebrow">Formação</p>
+            <h2>Trajetória acadêmica</h2>
+          </div>
+
+          <div class="education-grid">
+            <article class="education-card reveal">
+              <span>Conclusão prevista: 2029</span>
+              <h3>Engenharia de Software</h3>
+              <p>UniCEUB</p>
+            </article>
+            <article class="education-card reveal">
+              <span>Concluído em 2025</span>
+              <h3>Ensino Médio Completo</h3>
+              <p>Escola SEB Brasília</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section activities" id="atividades">
+        <div class="section-inner two-column">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Atividades</p>
+            <h2>Vivências que fortalecem comunicação e pensamento crítico.</h2>
+          </div>
+          <article class="activity-panel reveal">
+            <span>2025</span>
+            <h3>Simulação da ONU</h3>
+            <p>
+              Participação em simulação da ONU, com foco em debates, resolução de problemas globais
+              e desenvolvimento de comunicação formal em português e inglês.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> Vitor Franco Silva</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
